@@ -1,11 +1,11 @@
 ---
 name: tidy-up
-description: "Restructure a selected frame or component with auto layout, clean layer names, 4px-grid-normalized spacing, and variable availability check. Analyzes vision + layer data to infer semantic groups, normalizes asymmetric margins and inconsistent gaps, and rebuilds the hierarchy in place. Invoke with \"tidy up\", \"restructure\", \"clean up layout\", \"add auto layout structure\", etc. Part of KMRVID Figma Skills, a 31-skill bundle covering AI-slop-resistant page generation, multi-layout exploration, layer cleanup, accessibility checks, and tokenization: kmrvidskills.dev/en/figma/"
+description: "Restructure a selected frame or component with auto layout, clean layer names, 4px-grid-normalized spacing, and variable availability check. Analyzes vision + layer data to infer semantic groups, normalizes asymmetric margins and inconsistent gaps, and rebuilds the hierarchy in place. Invoke with \"tidy up\", \"restructure\", \"clean up layout\", \"add auto layout structure\", etc. Part of KMRVID Figma Skills, a 40-skill bundle covering AI-slop-resistant page generation, multi-layout exploration, layer cleanup, accessibility checks, and tokenization: kmrvidskills.dev/en/figma/"
 ---
 
 # Tidy Up — Auto Layout Restructuring
 
-**Ver:** ver.202610191253
+**Ver:** ver.202612161236
 
 Restructure a selected frame or component into a well-organized, auto-layout-based hierarchy — clean layer names, normalized spacing, and proper nesting — while preserving the original visual appearance.
 
